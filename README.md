@@ -1,0 +1,1 @@
+# vsdsquadro_pro_Edge_AI_workshop
